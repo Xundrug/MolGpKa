@@ -6,3 +6,40 @@
 *.bkp
 **/.vscode
 **/.vs
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+.tox/
+
+# Claude Code
+.claude/*
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE files
+.spyderproject
+.spyproject
+.ropeproject
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
